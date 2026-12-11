@@ -1,2 +1,2 @@
-﻿using var game = new GrandTheftCar.Game1();
+﻿using var game = new GtaClone.Game1();
 game.Run();
